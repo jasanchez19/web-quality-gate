@@ -1,0 +1,182 @@
+[
+  {
+    "id": "storefront-release",
+    "name": "Storefront release candidate",
+    "surface": "Public checkout flow",
+    "url": "https://storefront.example.test/checkout",
+    "build_ref": "release/2026.08.19-rc3",
+    "captured_at": "2026-08-19T17:40:00Z",
+    "collection": {
+      "method": "Synthetic adapter contract rehearsal",
+      "scanner_versions": {"lighthouse": "fixture-schema-12", "axe-core": "fixture-schema-4"},
+      "device_profile": "Desktop lab profile",
+      "viewport": "1440x900",
+      "cache_state": "cold"
+    },
+    "baseline": {
+      "build_ref": "release/2026.08.12",
+      "captured_at": "2026-08-12T17:40:00Z",
+      "performance": {
+        "aggregation": "median",
+        "samples": [
+          {"score": 0.96, "lcp_ms": 1680, "cls": 0.02, "inp_ms": 116, "ttfb_ms": 380},
+          {"score": 0.97, "lcp_ms": 1700, "cls": 0.02, "inp_ms": 118, "ttfb_ms": 390},
+          {"score": 0.97, "lcp_ms": 1710, "cls": 0.02, "inp_ms": 118, "ttfb_ms": 390},
+          {"score": 0.97, "lcp_ms": 1720, "cls": 0.03, "inp_ms": 120, "ttfb_ms": 400},
+          {"score": 0.98, "lcp_ms": 1740, "cls": 0.03, "inp_ms": 122, "ttfb_ms": 410}
+        ]
+      }
+    },
+    "evidence": {
+      "accessibility": {"critical_violations": 0, "serious_violations": 0, "moderate_violations": 1, "name_role_value_passed": true},
+      "performance": {
+        "aggregation": "median",
+        "samples": [
+          {"score": 0.95, "lcp_ms": 1790, "cls": 0.02, "inp_ms": 124, "ttfb_ms": 390},
+          {"score": 0.96, "lcp_ms": 1820, "cls": 0.03, "inp_ms": 126, "ttfb_ms": 400},
+          {"score": 0.96, "lcp_ms": 1840, "cls": 0.03, "inp_ms": 128, "ttfb_ms": 410},
+          {"score": 0.96, "lcp_ms": 1860, "cls": 0.03, "inp_ms": 130, "ttfb_ms": 420},
+          {"score": 0.97, "lcp_ms": 1900, "cls": 0.04, "inp_ms": 134, "ttfb_ms": 440}
+        ]
+      },
+      "seo": {"title_present": true, "meta_description_present": true, "canonical_present": true, "indexable": true},
+      "security": {"https_enforced": true, "hsts_present": true, "csp_present": true, "nosniff_present": true, "referrer_policy_present": true},
+      "reliability": {"broken_internal_links": 0, "failed_requests": 0, "console_errors": 0, "mixed_content_requests": 0}
+    }
+  },
+  {
+    "id": "docs-advisory",
+    "name": "Documentation preflight",
+    "surface": "Public documentation",
+    "url": "https://docs.example.test/getting-started",
+    "build_ref": "docs/1842",
+    "captured_at": "2026-08-19T17:45:00Z",
+    "collection": {
+      "method": "Synthetic adapter contract rehearsal",
+      "scanner_versions": {"lighthouse": "fixture-schema-12", "axe-core": "fixture-schema-4"},
+      "device_profile": "Desktop lab profile",
+      "viewport": "1440x900",
+      "cache_state": "cold"
+    },
+    "baseline": {
+      "build_ref": "docs/1811",
+      "captured_at": "2026-08-12T17:45:00Z",
+      "performance": {
+        "aggregation": "median",
+        "samples": [
+          {"score": 0.97, "lcp_ms": 1210, "cls": 0.01, "inp_ms": 76, "ttfb_ms": 270},
+          {"score": 0.98, "lcp_ms": 1230, "cls": 0.01, "inp_ms": 78, "ttfb_ms": 280},
+          {"score": 0.98, "lcp_ms": 1250, "cls": 0.01, "inp_ms": 80, "ttfb_ms": 285},
+          {"score": 0.98, "lcp_ms": 1270, "cls": 0.02, "inp_ms": 82, "ttfb_ms": 290},
+          {"score": 0.99, "lcp_ms": 1290, "cls": 0.02, "inp_ms": 84, "ttfb_ms": 300}
+        ]
+      }
+    },
+    "evidence": {
+      "accessibility": {"critical_violations": 0, "serious_violations": 0, "moderate_violations": 0, "name_role_value_passed": true},
+      "performance": {
+        "aggregation": "median",
+        "samples": [
+          {"score": 0.97, "lcp_ms": 1270, "cls": 0.01, "inp_ms": 80, "ttfb_ms": 275},
+          {"score": 0.98, "lcp_ms": 1300, "cls": 0.01, "inp_ms": 82, "ttfb_ms": 285},
+          {"score": 0.98, "lcp_ms": 1320, "cls": 0.01, "inp_ms": 84, "ttfb_ms": 290},
+          {"score": 0.98, "lcp_ms": 1340, "cls": 0.02, "inp_ms": 86, "ttfb_ms": 300},
+          {"score": 0.99, "lcp_ms": 1370, "cls": 0.02, "inp_ms": 90, "ttfb_ms": 315}
+        ]
+      },
+      "seo": {"title_present": true, "meta_description_present": false, "canonical_present": true, "indexable": true},
+      "security": {"https_enforced": true, "hsts_present": true, "csp_present": true, "nosniff_present": true, "referrer_policy_present": true},
+      "reliability": {"broken_internal_links": 0, "failed_requests": 0, "console_errors": 0, "mixed_content_requests": 0}
+    }
+  },
+  {
+    "id": "account-regression",
+    "name": "Account settings regression",
+    "surface": "Authenticated account settings",
+    "url": "https://account.example.test/settings",
+    "build_ref": "feature/profile-controls@9f14c2a",
+    "captured_at": "2026-08-19T18:05:00Z",
+    "collection": {
+      "method": "Synthetic adapter contract rehearsal",
+      "scanner_versions": {"lighthouse": "fixture-schema-12", "axe-core": "fixture-schema-4"},
+      "device_profile": "Desktop lab profile",
+      "viewport": "1440x900",
+      "cache_state": "cold"
+    },
+    "baseline": {
+      "build_ref": "release/account-stable",
+      "captured_at": "2026-08-12T18:05:00Z",
+      "performance": {
+        "aggregation": "median",
+        "samples": [
+          {"score": 0.94, "lcp_ms": 1990, "cls": 0.04, "inp_ms": 154, "ttfb_ms": 490},
+          {"score": 0.95, "lcp_ms": 2020, "cls": 0.05, "inp_ms": 158, "ttfb_ms": 500},
+          {"score": 0.95, "lcp_ms": 2050, "cls": 0.05, "inp_ms": 160, "ttfb_ms": 510},
+          {"score": 0.96, "lcp_ms": 2080, "cls": 0.05, "inp_ms": 164, "ttfb_ms": 520},
+          {"score": 0.96, "lcp_ms": 2110, "cls": 0.06, "inp_ms": 168, "ttfb_ms": 530}
+        ]
+      }
+    },
+    "evidence": {
+      "accessibility": {"critical_violations": 1, "serious_violations": 2, "moderate_violations": 4, "name_role_value_passed": false},
+      "performance": {
+        "aggregation": "median",
+        "samples": [
+          {"score": 0.92, "lcp_ms": 2150, "cls": 0.05, "inp_ms": 168, "ttfb_ms": 510},
+          {"score": 0.93, "lcp_ms": 2180, "cls": 0.06, "inp_ms": 172, "ttfb_ms": 520},
+          {"score": 0.93, "lcp_ms": 2210, "cls": 0.06, "inp_ms": 176, "ttfb_ms": 530},
+          {"score": 0.94, "lcp_ms": 2240, "cls": 0.06, "inp_ms": 180, "ttfb_ms": 540},
+          {"score": 0.94, "lcp_ms": 2280, "cls": 0.07, "inp_ms": 186, "ttfb_ms": 560}
+        ]
+      },
+      "seo": {"title_present": true, "meta_description_present": true, "canonical_present": true, "indexable": true},
+      "security": {"https_enforced": true, "hsts_present": true, "csp_present": false, "nosniff_present": true, "referrer_policy_present": true},
+      "reliability": {"broken_internal_links": 0, "failed_requests": 0, "console_errors": 0, "mixed_content_requests": 0}
+    }
+  },
+  {
+    "id": "campaign-regression",
+    "name": "Campaign landing-page regression",
+    "surface": "Public acquisition landing page",
+    "url": "https://campaign.example.test/fall",
+    "build_ref": "campaign/fall-launch@71be620",
+    "captured_at": "2026-08-19T18:12:00Z",
+    "collection": {
+      "method": "Synthetic adapter contract rehearsal",
+      "scanner_versions": {"lighthouse": "fixture-schema-12", "axe-core": "fixture-schema-4"},
+      "device_profile": "Desktop lab profile",
+      "viewport": "1440x900",
+      "cache_state": "cold"
+    },
+    "baseline": {
+      "build_ref": "campaign/summer-stable",
+      "captured_at": "2026-08-12T18:12:00Z",
+      "performance": {
+        "aggregation": "median",
+        "samples": [
+          {"score": 0.93, "lcp_ms": 2040, "cls": 0.03, "inp_ms": 134, "ttfb_ms": 450},
+          {"score": 0.94, "lcp_ms": 2070, "cls": 0.04, "inp_ms": 138, "ttfb_ms": 460},
+          {"score": 0.94, "lcp_ms": 2100, "cls": 0.04, "inp_ms": 140, "ttfb_ms": 470},
+          {"score": 0.95, "lcp_ms": 2130, "cls": 0.04, "inp_ms": 144, "ttfb_ms": 480},
+          {"score": 0.95, "lcp_ms": 2160, "cls": 0.05, "inp_ms": 148, "ttfb_ms": 500}
+        ]
+      }
+    },
+    "evidence": {
+      "accessibility": {"critical_violations": 0, "serious_violations": 0, "moderate_violations": 2, "name_role_value_passed": true},
+      "performance": {
+        "aggregation": "median",
+        "samples": [
+          {"score": 0.70, "lcp_ms": 4050, "cls": 0.16, "inp_ms": 270, "ttfb_ms": 900},
+          {"score": 0.71, "lcp_ms": 4120, "cls": 0.17, "inp_ms": 278, "ttfb_ms": 920},
+          {"score": 0.72, "lcp_ms": 4180, "cls": 0.18, "inp_ms": 284, "ttfb_ms": 940},
+          {"score": 0.73, "lcp_ms": 4250, "cls": 0.19, "inp_ms": 292, "ttfb_ms": 970},
+          {"score": 0.74, "lcp_ms": 4330, "cls": 0.20, "inp_ms": 302, "ttfb_ms": 1010}
+        ]
+      },
+      "seo": {"title_present": true, "meta_description_present": true, "canonical_present": true, "indexable": true},
+      "security": {"https_enforced": true, "hsts_present": true, "csp_present": true, "nosniff_present": true, "referrer_policy_present": true},
+      "reliability": {"broken_internal_links": 3, "failed_requests": 1, "console_errors": 1, "mixed_content_requests": 0}
+    }
+  }
+]

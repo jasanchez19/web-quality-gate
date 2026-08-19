@@ -1,0 +1,8 @@
+{
+  "testEngine": {"name": "axe-core", "version": "4.10.0-fixture"},
+  "url": "https://adapter.example.test/release",
+  "violations": [
+    {"id": "color-contrast", "impact": "serious", "nodes": [{"target": [".fixture-summary"]}]},
+    {"id": "region", "impact": "moderate", "nodes": [{"target": ["main"]}]}
+  ]
+}

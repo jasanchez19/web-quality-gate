@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-08-19T19:36:27.734Z",
+  "report": {
+    "path": "reports/quality-report.html",
+    "sha256": "1c3adfad85a831d4c250385eded43ed08141a5b008ecff59243a3046c9f774ea"
+  },
+  "viewports": {
+    "desktop": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "candidates": 4,
+      "visibleCandidates": 4,
+      "openCandidates": 1
+    },
+    "mobile": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "candidates": 4,
+      "visibleCandidates": 4,
+      "openCandidates": 1
+    }
+  },
+  "images": [
+    {
+      "path": "docs/images/quality-gate-desktop-overview.png",
+      "sha256": "dec356a0596e9d50c06d734f6848435e60980cdd0c0ec35ed62a7837056ae17d"
+    },
+    {
+      "path": "docs/images/quality-gate-evidence.png",
+      "sha256": "037afe578af6a05cab369387b9ebb8dd6ca54d5f0c2ad4dfbcaff92803260c70"
+    },
+    {
+      "path": "docs/images/quality-gate-mobile.png",
+      "sha256": "bfec90f63f5b707f5c432f6059c279fe1e428438acadeb6af9ce712a5c2fe521"
+    },
+    {
+      "path": "docs/images/web-quality-gate-social-preview.png",
+      "sha256": "8534e1462fb61260cf4d51dcafd0386003a21420d82043ff8df578129c409ff5"
+    }
+  ]
+}

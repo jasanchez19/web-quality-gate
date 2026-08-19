@@ -1,0 +1,17 @@
+{
+  "lighthouseVersion": "12.8.0-fixture",
+  "finalUrl": "https://adapter.example.test/release",
+  "categories": {
+    "performance": {"score": 0.94}
+  },
+  "audits": {
+    "largest-contentful-paint": {"numericValue": 1920},
+    "cumulative-layout-shift": {"numericValue": 0.04},
+    "interaction-to-next-paint": {"numericValue": 142},
+    "server-response-time": {"numericValue": 430},
+    "document-title": {"score": 1},
+    "meta-description": {"score": 1},
+    "canonical": {"score": 1},
+    "is-crawlable": {"score": 1}
+  }
+}
